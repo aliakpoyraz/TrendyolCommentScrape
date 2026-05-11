@@ -1,0 +1,14 @@
+requests
+pandas
+scikit-learn
+transformers
+torch
+matplotlib
+seaborn
+wordcloud
+joblib
+tqdm
+numpy
+selenium
+webdriver-manager
+beautifulsoup4
